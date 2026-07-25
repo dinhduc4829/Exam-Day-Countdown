@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đếm Ngược Ngày Diễn Ra Các Kỳ Thi Quan Trọng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main-wrapper">
+
+        <!-- HSG -->
+        <div class="liquid-card hsg">
+            <h1 class="card-title">KỲ THI HSG CẤP TỈNH 2026</h1>
+
+            <div class="exam-content">
+                <div class="exam-icon">
+                    <img src="/IMG/STH-HSG.webp" alt="Icon kỳ thi HSG">
+                </div>
+
+                <div class="countdown-container" id="hsg-countdown">
+                    <div class="time-segment">
+                        <span class="number" id="hsg-days">00</span>
+                        <span class="label">Ngày</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="hsg-hours">00</span>
+                        <span class="label">Giờ</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="hsg-minutes">00</span>
+                        <span class="label">Phút</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="hsg-seconds">00</span>
+                        <span class="label">Giây</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-msg" id="hsg-msg">
+                Kỳ thi HSG đã diễn ra! 🎉
+            </div>
+        </div>
+
+
+        <!-- HSA -->
+        <div class="liquid-card hsa">
+            <h1 class="card-title">KỲ THI HSA - ĐGNL ĐHQG HÀ NỘI</h1>
+
+            <div class="exam-content">
+                <div class="exam-icon">
+                    <img src="/IMG/HSA.jpg" alt="Icon kỳ thi HSA">
+                </div>
+
+                <div class="countdown-container" id="hsa-countdown">
+                    <div class="time-segment">
+                        <span class="number" id="hsa-days">00</span>
+                        <span class="label">Ngày</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="hsa-hours">00</span>
+                        <span class="label">Giờ</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="hsa-minutes">00</span>
+                        <span class="label">Phút</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="hsa-seconds">00</span>
+                        <span class="label">Giây</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-msg" id="hsa-msg">
+                Kỳ thi HSA đã diễn ra! 🧠
+            </div>
+        </div>
+
+
+        <!-- TSA -->
+        <div class="liquid-card tsa">
+            <h1 class="card-title">KỲ THI TSA - ĐGTD ĐH BÁCH KHOA HN</h1>
+
+            <div class="exam-content">
+                <div class="exam-icon">
+                    <img src="/IMG/TSA.png" alt="Icon kỳ thi TSA">
+                </div>
+
+                <div class="countdown-container" id="tsa-countdown">
+                    <div class="time-segment">
+                        <span class="number" id="tsa-days">00</span>
+                        <span class="label">Ngày</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="tsa-hours">00</span>
+                        <span class="label">Giờ</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="tsa-minutes">00</span>
+                        <span class="label">Phút</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="tsa-seconds">00</span>
+                        <span class="label">Giây</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-msg" id="tsa-msg">
+                Kỳ thi TSA đã diễn ra! 💡
+            </div>
+        </div>
+
+
+        <!-- SPT -->
+        <div class="liquid-card spt">
+            <h1 class="card-title">KỲ THI SPT - ĐGNL ĐH SƯ PHẠM HN</h1>
+
+            <div class="exam-content">
+                <div class="exam-icon">
+                    <img src="/IMG/SPT.webp" alt="Icon kỳ thi SPT">
+                </div>
+
+                <div class="countdown-container" id="spt-countdown">
+                    <div class="time-segment">
+                        <span class="number" id="spt-days">00</span>
+                        <span class="label">Ngày</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="spt-hours">00</span>
+                        <span class="label">Giờ</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="spt-minutes">00</span>
+                        <span class="label">Phút</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="spt-seconds">00</span>
+                        <span class="label">Giây</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-msg" id="spt-msg">
+                Kỳ thi SPT đã diễn ra! 📚
+            </div>
+        </div>
+
+
+        <!-- THPT -->
+        <div class="liquid-card thpt">
+            <h1 class="card-title">KỲ THI THPT QUỐC GIA 2027</h1>
+
+            <div class="exam-content">
+                <div class="exam-icon">
+                    <img src="/img/BGD-THPT.png" alt="Icon kỳ thi THPT">
+                </div>
+
+                <div class="countdown-container" id="thpt-countdown">
+                    <div class="time-segment">
+                        <span class="number" id="thpt-days">00</span>
+                        <span class="label">Ngày</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="thpt-hours">00</span>
+                        <span class="label">Giờ</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="thpt-minutes">00</span>
+                        <span class="label">Phút</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="thpt-seconds">00</span>
+                        <span class="label">Giây</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-msg" id="thpt-msg">
+                Kỳ thi THPT Quốc Gia đã diễn ra! 🚀
+            </div>
+        </div>
+
+
+        <!-- QDA -->
+        <div class="liquid-card qda">
+            <h1 class="card-title">KỲ THI QDA - ĐGNL BỘ QUỐC PHÒNG</h1>
+
+            <div class="exam-content">
+                <div class="exam-icon">
+                    <img src="/img/QDA.jpg" alt="Icon kỳ thi QDA">
+                </div>
+
+                <div class="countdown-container" id="qda-countdown">
+                    <div class="time-segment">
+                        <span class="number" id="qda-days">00</span>
+                        <span class="label">Ngày</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="qda-hours">00</span>
+                        <span class="label">Giờ</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="qda-minutes">00</span>
+                        <span class="label">Phút</span>
+                    </div>
+
+                    <div class="time-segment">
+                        <span class="number" id="qda-seconds">00</span>
+                        <span class="label">Giây</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-msg" id="qda-msg">
+                Kỳ thi QDA đã diễn ra! 🎖️
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

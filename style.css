@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Ảnh nền cục bộ của bạn */
+    background: url('./IMG/ITbackground.jpg') no-repeat center center/cover;
+    background-attachment: fixed;
+    padding: 40px 20px;
+    overflow-y: auto;
+    background-size: cover;
+}
+
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    width: 100%;
+    max-width: 800px;
+}
+
+/* --- LIQUID GLASS EFFECT (BẢN TRONG SUỐT HƠN) --- */
+.liquid-card {
+    position: relative;
+    padding: 2.5rem 2rem;
+    border-radius: 35px;
+    text-align: center;
+    color: #ffffff;
+
+    /* 1. Giảm blur từ 20px xuống 1px để trong suốt hơn, tăng saturate để ảnh nền rực rỡ hơn */
+    backdrop-filter: blur(1px) saturate(150%);
+    -webkit-backdrop-filter: blur(1px) saturate(150%);
+
+    /* 2. Giảm độ đục của nền trắng xuống còn 0.005 (rất mỏng) */
+    background: rgba(255, 255, 255, 0.005);
+
+    /* Viền bẻ cong ánh sáng ở mép (giữ nguyên để không mất hiệu ứng kính) */
+    border: 1px solid transparent;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.015), rgba(255, 255, 255, 0.015)),
+        linear-gradient(145deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 50%, rgba(0, 0, 0, 0.5) 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+
+    /* Đổ bóng (giảm nhẹ độ đục của bóng để nhìn thanh thoát hơn) */
+    box-shadow:
+        0 25px 50px rgba(0, 0, 0, 0.35),
+        inset 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+/* Glossy highlight (Bóng sáng bề mặt) */
+.liquid-card::before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 15px;
+    right: 15px;
+    height: 30%;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0));
+    border-radius: 30px 30px 50% 50% / 30px 30px 15px 15px;
+    pointer-events: none;
+}
+
+.card-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.time-segment {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 0.8rem;
+    border-radius: 20px;
+    min-width: 90px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.number {
+    font-size: 2.4rem;
+    font-weight: 800;
+    display: block;
+    font-variant-numeric: tabular-nums;
+}
+
+.label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: 4px;
+    display: block;
+}
+
+/* --- ĐỔI MÀU RIÊNG CHO TỪNG KHỐI --- */
+/* HSG: Màu Xanh Cyan */
+.hsg .number {
+    background: linear-gradient(135deg, #00f2ff, #0088ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* HSA: Màu Xanh Lá Emerald */
+.hsa .number {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* THPT: Màu Đỏ Cam/Hồng */
+.thpt .number {
+    background: linear-gradient(135deg, #df5aee, #c86034);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* QDA: Màu Vàng Gold */
+.qda .number {
+    background: linear-gradient(135deg, #f8c82d, #ea6039);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.status-msg {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #fff;
+    display: none;
+}
+
+/* TSA: Màu Tím Indigo */
+.tsa .number {
+    background: linear-gradient(135deg, #db2d2d, #ba0202);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* SPT: Màu Xanh Dương Sapphire */
+.spt .number {
+    background: linear-gradient(135deg, #3156fd, #841cec);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Khu vực icon + countdown */
+.exam-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Khung icon */
+.exam-icon {
+    width: 130px;
+    height: 130px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background: rgba(0, 0, 0, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 25px;
+
+    box-shadow:
+        inset 0 0 15px rgba(255, 255, 255, 0.08),
+        0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Ảnh icon */
+.exam-icon img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.45));
+}
+
+/* Responsive cho điện thoại */
+@media (max-width: 600px) {
+    .exam-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .exam-icon {
+        width: 100px;
+        height: 100px;
+    }
+
+    .exam-icon img {
+        width: 70px;
+        height: 70px;
+    }
+}
